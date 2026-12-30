@@ -16,7 +16,8 @@ python3 sources/make_local.py index.html index-hors-ligne.html
 
 ## Contenu du dépôt
 
-- `index.html` : le site complet (HTML, CSS et JavaScript dans un seul fichier).
+- `index.html` : le site (HTML, CSS et JavaScript dans un seul fichier).
+- `myuniverse.html` : le jeu de civilisation MyUniverse, ouvert dans le site.
 - `sources/` : les données qui ont servi à le construire.
   - `data/` : cours détaillés de français, SVT et histoire (`fr`, `svt`, `hist`, en `.py` et `.json`).
   - `qs/` : banques de questions à choix multiple ajoutées aux chapitres.
@@ -29,3 +30,7 @@ python3 sources/make_local.py index.html index-hors-ligne.html
 - Le découpage en chapitres et les contenus (cours, questions, dates) ont été rédigés sans comparaison ligne à ligne avec les programmes officiels : à vérifier avec les manuels.
 - Les cours de maths et de physique-chimie viennent d'une autre source de travail et ne sont pas dans `sources/`.
 - Pas de comptes, d'espace parent, de coach IA ni de PDF dans la version actuelle.
+
+## Important : deux fichiers à garder ensemble
+
+`index.html` ouvre le jeu MyUniverse depuis `myuniverse.html`. Les deux fichiers doivent rester dans le même dossier (sur Netlify, GitHub Pages ou en local), sinon le jeu affiche une page introuvable.
