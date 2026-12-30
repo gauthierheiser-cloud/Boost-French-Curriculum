@@ -1,0 +1,4 @@
+{"name":"boost-4eme","private":true,"type":"module",
+"scripts":{"dev":"next dev","build":"prisma generate && next build","test":"vitest run"},
+"dependencies":{"next":"^15","react":"^19","react-dom":"^19","@prisma/client":"^6"},
+"devDependencies":{"prisma":"^6","typescript":"^5","vitest":"^3","@types/react":"^19","@types/node":"^22"}}

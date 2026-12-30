@@ -1,0 +1,6 @@
+body{margin:0;font-family:"Trebuchet MS",sans-serif;background:#f3f6ff;color:#17204a;line-height:1.5}
+main{max-width:40rem;margin:auto;padding:1.5rem}
+input,button{font:inherit;padding:.7rem;border-radius:.6rem;border:2px solid #aab4dd;margin:.25rem 0}
+button{background:#ffb627;border-color:#ffb627;font-weight:bold;cursor:pointer}
+.card{display:block;color:#fff;padding:1.5rem;border-radius:1rem;margin:1rem 0;text-decoration:none}
+progress{width:100%;accent-color:#ff8a00}
